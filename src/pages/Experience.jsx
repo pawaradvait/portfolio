@@ -5,20 +5,18 @@ export default function Experience() {
       title: 'Full Stack Developer',
       company: 'ReactorBee Pvt Ltd',
       period: '12/2024 - Present',
-      
       description: 'Company focused on web technology solutions. Worked on Liferay DXP to develop enterprise portals using Service Builder, MVC Portlet, and Headless APIs. Implemented permission modules and integrated backend services with PostgreSQL. Delivered 10+ projects combining frontend and backend technologies.',
       skills: ['React', 'Firebase', 'Spring Boot', 'AI Integration', 'Liferay DXP', 'PostgreSQL', 'JavaScript', 'Java']
     },
-   
   ]
 
   return (
     <main className="w-full">
       <section className="border-b-[3px] border-black bg-white">
         <div className="p-4">
-          <h1 className="font-headline-lg text-headline-lg uppercase mb-4">CURRENTLY WORKING</h1>
+          <h1 className="font-headline-lg text-black text-headline-lg uppercase mb-4">CURRENTLY WORKING</h1>
           <p className="font-body-md text-body-md max-w-2xl">
-            Currently working at ReactorBee Pvt Ltd , focusing on web technology solutions, enterprise portal development, and AI integration projects.
+            Currently working at ReactorBee Pvt Ltd, focusing on web technology solutions, enterprise portal development, and AI integration projects.
           </p>
         </div>
       </section>
@@ -31,8 +29,8 @@ export default function Experience() {
             <p className="font-body-md text-body-md text-gray-600 mb-3">{exp.period}</p>
             <p className="font-body-md text-body-md mb-4">{exp.description}</p>
             <div className="flex flex-wrap gap-2">
-              {exp.skills.map((skill, idx) => (
-                <span key={idx} className="bg-black text-white px-3 py-1 font-label-bold text-xs uppercase border-[3px] border-black">
+              {exp.skills.map((skill, i) => (
+                <span key={i} className="bg-black text-white px-3 py-1 font-label-bold text-xs uppercase border-[3px] border-black">
                   {skill}
                 </span>
               ))}

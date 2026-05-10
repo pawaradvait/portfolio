@@ -9,12 +9,12 @@ import ProjectsPage from './pages/ProjectsPage'
 import Contact from './pages/Contact'
 import './App.css'
 
-function App() {
+export default function App() {
   return (
     <Router>
       <div className="flex flex-col min-h-screen">
         <Header />
-        <div className="flex-grow">
+        <div className="flex-grow overflow-hidden">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/experience" element={<Experience />} />
@@ -29,5 +29,3 @@ function App() {
     </Router>
   )
 }
-
-export default App

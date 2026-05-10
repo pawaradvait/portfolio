@@ -138,9 +138,9 @@ export default function Home() {
     <main className="w-full">
       {/* Hero Section */}
       <section className="p-4 border-b-[3px] border-black bg-white">
-        <h1 className="font-headline-xl text-black text-[80px] leading-[0.9] uppercase break-words mb-6">
-          Software <br /> <span className="bg-[#FF5C00] text-white px-2">Developer</span>
-        </h1>
+<h1 className="font-headline-xl text-black text-[40px] sm:text-[55px] md:text-[80px] leading-[0.9] uppercase break-words mb-6">
+  Software <br /> <span className="bg-[#FF5C00] text-white px-2">Developer</span>
+</h1>
         <div className="border-[3px] border-black bg-[#FF5C00] p-6 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] mb-6 active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition-none">
         <p className="font-label-bold text-white uppercase mb-1">
   Hi there! My name is Advait Pawar.
