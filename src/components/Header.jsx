@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import resumePdf from '../assets/Advait-Pawar.pdf'
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -28,6 +29,13 @@ export default function Header() {
               {item.label}
             </Link>
           ))}
+          <a
+            href={resumePdf}
+            download="Advait-Pawar-Resume.pdf"
+            className="px-4 py-2 border-[3px] border-black dark:border-white bg-[#FF5C00] text-white font-label-bold uppercase text-xs shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] dark:shadow-[3px_3px_0px_0px_rgba(255,255,255,1)] hover:opacity-90 transition-none"
+          >
+            Resume
+          </a>
         </nav>
 
         <button
@@ -55,6 +63,14 @@ export default function Header() {
           <Link to="/contact" className="block w-full px-4 py-4 border-t-[3px] border-black dark:border-white text-black dark:text-white font-bold uppercase hover:bg-[#FF5C00] hover:text-white transition-none" onClick={() => setMobileMenuOpen(false)}>
             Contact
           </Link>
+          <a
+            href={resumePdf}
+            download="Advait-Pawar-Resume.pdf"
+            className="block w-full px-4 py-4 col-span-2 border-t-[3px] border-black dark:border-white bg-[#FF5C00] text-white font-bold uppercase hover:opacity-90 transition-none"
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            Download Resume
+          </a>
           </div>
         </nav>
       )}

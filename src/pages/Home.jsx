@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import resumePdf from '../assets/Advait-Pawar.pdf'
 
 export default function Home() {
   const [activeVideoId, setActiveVideoId] = useState(null)
@@ -149,6 +150,18 @@ export default function Home() {
 <p className="font-headline-md text-white">
   I am a Full Stack Developer with experience in ReactJS for building responsive web applications and Java with Spring Boot for developing scalable backend services.
 </p> </div>
+        <div className="flex flex-wrap gap-4 mb-6">
+          <Link to="/projects" className="bg-[#FF5C00] text-white border-[3px] border-black px-6 py-4 font-label-bold text-sm uppercase shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition-none hover:opacity-90 inline-block">
+            View Projects
+          </Link>
+          <a
+            href={resumePdf}
+            download="Advait-Pawar-Resume.pdf"
+            className="bg-white text-black border-[3px] border-black px-6 py-4 font-label-bold text-sm uppercase shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition-none hover:bg-black hover:text-white inline-block"
+          >
+            Download Resume
+          </a>
+        </div>
         <div className="grid grid-cols-1 gap-4">
           <div className="w-full bg-black text-white p-6 font-headline-md uppercase border-[3px] border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-none">
             <p className="text-[48px] leading-none mb-2">30+</p>
