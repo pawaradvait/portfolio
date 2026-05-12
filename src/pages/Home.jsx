@@ -148,7 +148,10 @@ export default function Home() {
 </p>
 
 <p className="font-headline-md text-white">
-  I am a Full Stack Developer with experience in ReactJS for building responsive web applications and Java with Spring Boot for developing scalable backend services.
+  Experienced software developer specializing in scalable enterprise application development.<br />
+  Expertise in Java, Spring Boot, Microservices, and Liferay.<br />
+  Skilled in secure REST APIs, distributed systems, and cloud-native applications.<br />
+  Strong full-stack experience with ReactJS, Angular, and database design.
 </p> </div>
         <div className="flex flex-wrap gap-4 mb-6">
           <Link to="/projects" className="bg-[#FF5C00] text-white border-[3px] border-black px-6 py-4 font-label-bold text-sm uppercase shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none transition-none hover:opacity-90 inline-block">
